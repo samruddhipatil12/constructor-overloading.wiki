@@ -10,7 +10,7 @@ public class A {
 	int a; double b; String c;
 	A() // default constructor
 	{
-		a=100; b=45.35; c="sam";
+		a=100; b=45.35; c="samruddhi";
 	}
 	A(int x)  // parameterized constructor
 	{
