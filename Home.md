@@ -46,3 +46,5 @@ public class A {
  - After that we assign some values in default constructor.
  - To assign some values in parameterized constructor first we need to create object of those constructor. The values to be given in the parameterized 
    constructor will be assigned to the parameterized constructor object.
+ - Any value found in int x ,double y and String z will be stored in instance variable int a , double b and string c.
+ - Now we call the main method and run our program.
